@@ -1,3 +1,4 @@
+
  # MCP Hospital Audit Proxy
 
 A mini MCP-based project that connects Claude Desktop to a local hospital database through a Python MCP server and an audit proxy.
@@ -18,9 +19,9 @@ For example:
 Claude uses MCP tools to communicate with the local hospital database and returns the result in normal language.
 
 The audit proxy sits between Claude and the hospital server. 
-==> It records tool activity.
-==> redacts sensitive information from logs. 
-==>>  maintains a hash chain to detect modifications.
+    It records tool activity.
+    redacts sensitive information from logs. 
+    maintains a hash chain to detect modifications.
 
 ## Technologies Used
 - Python
@@ -66,3 +67,6 @@ Each audit entry contains the hash of the previous entry. This helps identify ch
 
 **6. Verification**
 The verification script checks the audit log and reports whether tampering has been detected.
+
+# mcp-audit-proxy
+A simple MCP-based hospital audit proxy that protects patient data through PII {Personally Identifiable Information} redaction and maintains tamper-evident activity logs.
